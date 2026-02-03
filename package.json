@@ -5,9 +5,9 @@
   "main": "./dist/server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "tsc",
-    "start": "node ./dist/server.js",
-    "dev": "nodemon --watch src --ext ts,json --exec npx ts-node src/server.ts"
+    "build": "node init && tsc",
+    "start": "node init && node ./dist/server.js",
+    "dev": "node init && nodemon --watch src --ext ts,json --exec npx ts-node src/server.ts"
   },
   "keywords": [],
   "author": "",
@@ -34,6 +34,7 @@
     "jsonwebtoken": "^9.0.3",
     "mongoose": "^9.1.5",
     "morgan": "^1.10.1",
+    "node-fetch": "^3.3.2",
     "nodemailer": "^7.0.12"
   }
 }
